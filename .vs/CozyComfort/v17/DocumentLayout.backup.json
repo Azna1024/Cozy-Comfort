@@ -1,0 +1,690 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\CozyComfort\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\auth.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\api\\auth.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\CozyComfortBackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\CozyComfortBackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Data\\CozyComfortDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Data\\CozyComfortDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\order.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\api\\order.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\distributor.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\api\\distributor.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\blanket.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\api\\blanket.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\DistributorDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\components\\Dashboard\\DistributorDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\ManufacturerDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\components\\Dashboard\\ManufacturerDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\pages\\Register.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\pages\\Register.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\pages\\Login.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\pages\\Login.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\SellerDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\src\\components\\Dashboard\\SellerDashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Models\\Manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Distributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Models\\Distributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Blanket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Models\\Blanket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Auth\\LoginRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Models\\Auth\\LoginRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\public\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\robots.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\public\\robots.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\placeholder.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortFrontend\\public\\placeholder.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\OrderService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Services\\OrderService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\ManufacturerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Services\\ManufacturerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\JwtService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Services\\JwtService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\DistributorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Services\\DistributorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\BlanketService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Services\\BlanketService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Auth\\RegisterRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Models\\Auth\\RegisterRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Controllers\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\ManufacturerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Controllers\\ManufacturerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\DistributorController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Controllers\\DistributorController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\BlanketController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Controllers\\BlanketController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\BlanketServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend.Tests\\BlanketServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\CozyComfortBackend.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend.Tests\\CozyComfortBackend.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\AuthServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend.Tests\\AuthServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CozyComfortBackend.Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Program.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Program.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:02:37.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:39:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:40:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CozyComfortBackend.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\CozyComfortBackend.csproj",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\CozyComfortBackend.csproj",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\CozyComfortBackend.csproj",
+              "RelativeToolTip": "CozyComfortBackend\\CozyComfortBackend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T04:55:06.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "blanket.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\blanket.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\api\\blanket.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\blanket.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\api\\blanket.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-16T15:19:29.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "auth.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\auth.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\api\\auth.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\auth.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\api\\auth.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-16T15:12:49.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ManufacturerDashboard.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\ManufacturerDashboard.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\components\\Dashboard\\ManufacturerDashboard.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\ManufacturerDashboard.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\components\\Dashboard\\ManufacturerDashboard.tsx",
+              "ViewState": "AgIAAAsBAAAAZ2ZmZiYuwIMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-14T11:54:01.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CozyComfortDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Data\\CozyComfortDbContext.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Data\\CozyComfortDbContext.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Data\\CozyComfortDbContext.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Data\\CozyComfortDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:31:52.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "distributor.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\distributor.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\api\\distributor.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\distributor.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\api\\distributor.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-16T15:19:43.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "order.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\order.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\api\\order.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\api\\order.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\api\\order.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-16T15:19:53.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CozyComfortBackend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T15:39:40.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DistributorDashboard.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\DistributorDashboard.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\components\\Dashboard\\DistributorDashboard.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\DistributorDashboard.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\components\\Dashboard\\DistributorDashboard.tsx",
+              "ViewState": "AgIAABgCAAAA0MzMzMwqwF4CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-14T11:53:52.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\pages\\Register.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\pages\\Register.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\pages\\Register.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\pages\\Register.tsx",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAmwLgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-14T11:55:29.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SellerDashboard.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\SellerDashboard.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\components\\Dashboard\\SellerDashboard.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\components\\Dashboard\\SellerDashboard.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\components\\Dashboard\\SellerDashboard.tsx",
+              "ViewState": "AgIAAHUBAAAAAAAAAAAmwKoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-14T11:54:16.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.tsx",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\pages\\Login.tsx",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\src\\pages\\Login.tsx",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\src\\pages\\Login.tsx",
+              "RelativeToolTip": "CozyComfortFrontend\\src\\pages\\Login.tsx",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAmwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-02-14T11:55:22.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Distributor.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Distributor.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Models\\Distributor.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Distributor.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Models\\Distributor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:32:29.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Manufacturer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Manufacturer.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Models\\Manufacturer.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Manufacturer.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Models\\Manufacturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:32:40.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Order.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:32:49.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\User.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:32:57.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Blanket.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Blanket.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Models\\Blanket.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Blanket.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Models\\Blanket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:32:18.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Models\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Models\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:32:02.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\index.html",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\index.html",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\index.html",
+              "RelativeToolTip": "CozyComfortFrontend\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-02-13T08:03:35.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "favicon.ico -  [English (United Kingdom)] - Icon [256x256, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\favicon.ico",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\public\\favicon.ico",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\favicon.ico -  [English (United Kingdom)] - Icon [256x256, 32 bit, PNG]",
+              "RelativeToolTip": "CozyComfortFrontend\\public\\favicon.ico -  [English (United Kingdom)] - Icon [256x256, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-02-13T07:58:18.798Z",
+              "EditorCaption": " -  [English (United Kingdom)] - Icon [256x256, 32 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "robots.txt",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\robots.txt",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\public\\robots.txt",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\robots.txt",
+              "RelativeToolTip": "CozyComfortFrontend\\public\\robots.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-13T08:00:06.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "placeholder.svg",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\placeholder.svg",
+              "RelativeDocumentMoniker": "CozyComfortFrontend\\public\\placeholder.svg",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortFrontend\\public\\placeholder.svg",
+              "RelativeToolTip": "CozyComfortFrontend\\public\\placeholder.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAC1DAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKMSURBVDhPjZNLSFRhFMd/3507M/dKPsacsYelWGZZFFJRkdSmNrUoatMiKggSN2YFEUX3MvQiiBYWtFAyggoXPSGyhQuhFrXQFr7GMFOowcZMUO9MM3pPi9Eao6gf/Bcfh3PO/5yPo8jAsqxI5vtvKKXuhMPhK4jInIBlWRH5Bw0NDYOWZUVs264B0DILKEUXCCIpZOIi7uetpHpCxN8GiffU4rrThEIhXzgcXiEidbZtH/5ZQKTV\u002B72oItjSYfG5vxwneoX2/iW80dvxb4ji9D4BIBAIeBsbG4fSOXJWzSR7qpt9D\u002BvWndpTlNXL2HCQ28PXaIuVEB2Dmsp8DiZqyN35FAFiw19IJpPcbmrq0wCq7\u002BvHd5Y\u002B2rMy5y3OcBXmqtccq9rB/uUFKI/GzfZRPhRdBhEQIRgKUlxSAoAm0uqtWNB5Yu\u002Bier5\u002BWOoWbnxAwAwQzDao3lLIobX5ePxemiImroCIzFm\u002BztT7/CPLzi8ej\u002BVxdeyu1nJjgMR3FwDl0fD4dJRHozuWACStjM/TGDlZ50tNqHuxejo\u002B\u002BZPL8wwqCvxUFPhZFfBSbIBMJti0wJjpDpJRQXfjzr6uj9u\u002BtYysCWijA4OPqzeXpVLJtE010zS9cZDM1DTa9ASLmoaOnh4cEYaySsoa30T5Mp5kPD7Ni\u002B5Rtt7qofzqO553jqQHmHExi5p8RcRNsb6y7VWtnm1ecjUdcdM7QClwhQPl8zi3o\u002BiXdREMMwvbtvv0KYfmRJSBtvlVY93O6ujLlc8WdsYcdE1RmutlV3kO20tzcXFRohBFerQ/ccE6c11EJB53xIk7EndmNSnObxIRsSwrMucWUvh2AxiGiWmYGOassjB/0yxzzPzvOWfyAyvlXYiiBFoWAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-02-13T07:59:26.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\OrderService.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Services\\OrderService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwEIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:33:57.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ManufacturerService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\ManufacturerService.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Services\\ManufacturerService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\ManufacturerService.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Services\\ManufacturerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:33:50.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\JwtService.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:33:43.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DistributorService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\DistributorService.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Services\\DistributorService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\DistributorService.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Services\\DistributorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:33:30.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BlanketService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\BlanketService.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Services\\BlanketService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\BlanketService.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Services\\BlanketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:33:17.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Services\\AuthService.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:33:08.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Models\\Auth\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Models\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Models\\Auth\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:32:10.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\UserController.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:30:20.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAmwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:30:13.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ManufacturerController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\ManufacturerController.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Controllers\\ManufacturerController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\ManufacturerController.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Controllers\\ManufacturerController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:30:05.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DistributorController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\DistributorController.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Controllers\\DistributorController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\DistributorController.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Controllers\\DistributorController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:29:56.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BlanketController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\BlanketController.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Controllers\\BlanketController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\BlanketController.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Controllers\\BlanketController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:29:45.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CozyComfortBackend\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T04:29:38.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CozyComfortBackend.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\CozyComfortBackend.Tests.csproj",
+              "RelativeDocumentMoniker": "CozyComfortBackend.Tests\\CozyComfortBackend.Tests.csproj",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\CozyComfortBackend.Tests.csproj",
+              "RelativeToolTip": "CozyComfortBackend.Tests\\CozyComfortBackend.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T04:52:17.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend.Tests\\AuthServiceTests.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\AuthServiceTests.cs",
+              "RelativeToolTip": "CozyComfortBackend.Tests\\AuthServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:43:55.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BlanketServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\BlanketServiceTests.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend.Tests\\BlanketServiceTests.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\BlanketServiceTests.cs",
+              "RelativeToolTip": "CozyComfortBackend.Tests\\BlanketServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:38:16.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "CozyComfortBackend.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CozyComfort\\CozyComfortBackend.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "CozyComfortBackend.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:11:07.381Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

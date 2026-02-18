@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CozyComfortFrontend",
+    "\\CozyComfortFrontend\\public",
+    "\\CozyComfortFrontend\\src",
+    "\\CozyComfortFrontend\\src\\api",
+    "\\CozyComfortFrontend\\src\\components",
+    "\\CozyComfortFrontend\\src\\components\\Dashboard"
+  ],
+  "SelectedNode": "\\CozyComfortFrontend\\src\\api\\order.tsx",
+  "PreviewInSolutionExplorer": false
+}
